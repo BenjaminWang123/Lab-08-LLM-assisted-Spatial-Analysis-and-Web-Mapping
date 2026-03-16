@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaflet Web Map</title>
+
+    <!-- Leaflet CSS -->
+    <!-- Removed integrity and crossorigin to avoid blocking issues -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Basic styling for the map container (can also be in style.css) -->
+    <style>
+        #map {
+            height: 100vh; /* Make the map fill the viewport height */
+            width: 100%;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Prevent scrollbars if map is 100vh/100vw */
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+
+    <!-- Leaflet JavaScript -->
+    <!-- Removed integrity and crossorigin to avoid blocking issues -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Your map script -->
+    <script src="js/map.js"></script>
+</body>
+</html>

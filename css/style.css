@@ -1,0 +1,113 @@
+/*
+ * style.css
+ *
+ * This file contains custom CSS styles for the Seattle Coffee Shops web map.
+ * It defines the layout and appearance of the map container, title, and legend.
+ */
+
+/* Ensure HTML and body take full height and remove default margins */
+html, body {
+    height: 100%; /* Make HTML and body fill the viewport height */
+    margin: 0;   /* Remove default margin around the body */
+    padding: 0;  /* Remove default padding */
+    font-family: Arial, sans-serif; /* Set a consistent font */
+    overflow: hidden; /* Prevent scrolling if elements overflow */
+}
+
+/* Style for the map container */
+#map {
+    width: 100%;       /* Map takes full width of its parent */
+    height: 100%;      /* Map takes full height of its parent */
+    position: absolute; /* Position relative to the viewport */
+    top: 0;
+    left: 0;
+    z-index: 1;        /* Ensure map is behind overlays like title/legend */
+}
+
+/* Style for the map title */
+#map-title {
+    position: absolute; /* Position over the map */
+    top: 10px;          /* 10px from the top */
+    left: 50%;          /* Center horizontally */
+    transform: translateX(-50%); /* Adjust for true centering */
+    background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white background */
+    padding: 10px 20px; /* Padding inside the title box */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Subtle shadow */
+    z-index: 2;         /* Ensure title is above the map */
+    text-align: center; /* Center the text */
+    color: #333;        /* Dark grey text color */
+}
+
+#map-title h1 {
+    margin: 0;          /* Remove default margin from h1 */
+    font-size: 24px;    /* Font size for the title */
+}
+
+/* Style for the map legend */
+#map-legend {
+    position: absolute; /* Position over the map */
+    bottom: 20px;       /* 20px from the bottom */
+    left: 20px;         /* 20px from the left */
+    background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white background */
+    padding: 10px 15px; /* Padding inside the legend box */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Subtle shadow */
+    z-index: 2;         /* Ensure legend is above the map */
+    font-size: 14px;    /* Font size for legend text */
+    color: #333;        /* Dark grey text color */
+}
+
+#map-legend h3 {
+    margin-top: 0;      /* Remove default top margin from h3 */
+    margin-bottom: 10px; /* Space below the heading */
+    font-size: 16px;    /* Font size for legend heading */
+    border-bottom: 1px solid #ccc; /* Separator line */
+    padding-bottom: 5px; /* Space below separator */
+}
+
+/* Style for individual legend symbols */
+.legend-symbol {
+    display: inline-block; /* Allows width/height to be set and text to flow */
+    width: 12px;           /* Width of the symbol icon */
+    height: 12px;          /* Height of the symbol icon */
+    border-radius: 50%;    /* Make it a circle */
+    margin-right: 8px;     /* Space between symbol and text */
+    vertical-align: middle; /* Align with middle of text */
+}
+
+/* Specific style for coffee shop symbol */
+.legend-symbol.coffee-shop {
+    background-color: #d62728; /* A distinctive red color for coffee shops */
+    border: 1px solid #a80000; /* Darker border for definition */
+}
+
+/* **Explanation for `css/style.css`:**
+This file controls the visual presentation of your web map.
+-   It ensures the map container (`#map`) fills the entire screen.
+-   It styles the map title (`#map-title`) and legend (`#map-legend`) to be prominently displayed on top of the map, with a semi-transparent background for readability.
+-   It defines styles for the legend symbols, specifically a red circle for "Coffee Shop" points, to match typical point visualization. */
+
+.info.legend {
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #555;
+    font-size: 14px;
+}
+
+.info.legend b {
+    margin-bottom: 5px;
+    display: block;
+}
+
+.info.legend i {
+    width: 18px;
+    height: 18px;
+    float: left;
+    margin-right: 8px;
+    opacity: 0.7;
+}
